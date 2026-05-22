@@ -1,0 +1,127 @@
+/* Custom Cyberpunk Dark Theme */
+:root {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #0d0e15;
+  background-image:
+    linear-gradient(rgba(13, 14, 21, 0.85), rgba(13, 14, 21, 0.85)),
+    url("https://unsplash.com"); /* Brick wall texture placeholder */
+  background-size: cover;
+  color: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 30px;
+}
+
+/* Header & Neon Logo styling */
+.app-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.logo-container {
+  border: 4px solid #9d4edd;
+  border-radius: 20px;
+  padding: 15px 50px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  box-shadow:
+    0 0 15px #9d4edd,
+    inset 0 0 15px #9d4edd;
+  text-shadow: 0 0 10px #ff007f;
+  color: #ff007f;
+}
+
+/* Navigation Buttons with Neon Borders */
+.app-navigation {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-button {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #00f0ff;
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 0 5px #00f0ff;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-button:hover,
+.nav-button.active {
+  background-color: #00f0ff;
+  color: #000000;
+  box-shadow: 0 0 20px #00f0ff;
+}
+
+/* Control Panel & Forms alignment exactly like the image grid */
+.controls-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: rgba(20, 20, 35, 0.6);
+  border: 1px solid #3a3a50;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+}
+
+.controls-form input[type="text"] {
+  background: #121225;
+  border: 1px solid #ff007f;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  box-shadow: 0 0 5px rgba(255, 0, 127, 0.3);
+}
+
+.controls-form button {
+  background: transparent;
+  border: 2px solid #ff007f;
+  color: #ff007f;
+  box-shadow: 0 0 5px #ff007f;
+  font-weight: bold;
+  padding: 7px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.controls-form button:hover {
+  background: #ff007f;
+  color: #000000;
+  box-shadow: 0 0 15px #ff007f;
+}
+
+/* Racing Track Lanes styling */
+.car-track-row {
+  border-bottom: 2px solid #1f1f3a;
+  padding: 15px 0;
+}
+
+.track-lane {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, #181829 0%, #111122 100%);
+  border-left: 5px solid #ff0055; /* Start line indicator */
+  border-right: 5px solid #00f0ff; /* Finish line indicator */
+  padding: 10px;
+  position: relative;
+}
+
+.car-visualizer {
+  position: absolute;
+  left: 0;
+  filter: drop-shadow(
+    0 0 8px currentColor
+  ); /* Glowing effect on car SVGs based on their custom color */
+}
